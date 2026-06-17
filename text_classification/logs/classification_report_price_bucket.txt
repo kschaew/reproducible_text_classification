@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+       cheap       0.29      0.33      0.31         6
+   expensive       0.20      0.17      0.18         6
+
+    accuracy                           0.25        12
+   macro avg       0.24      0.25      0.24        12
+weighted avg       0.24      0.25      0.24        12
